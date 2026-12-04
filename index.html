@@ -12,50 +12,49 @@
     <!-- CSS-->
     <link rel="stylesheet" href="estilos.css">
     <title>DevSpace</title>
+
+    <!--FAVICON-->
+    <link rel="icon" type="image/x-icon" href="/img/favicon-devspace.ico">
+
+    <!--GOOGLE FONTS-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
+
 
 <body class="bg-black">
 
-    <!-- Menú de navegación -->
-    <nav class="align-items-center navbar-expand-lg  navbar-dark ">
+    <!--Menú de navegación-->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container d-flex flex-wrap">
 
-        <div class="container d-flex align-items-center ">
-
-            <!-- Logo -->
-            <a class="navbar-brand me-4 " href="#inicio">
+            <!--Logo-->
+            <a class="navbar-brand me-auto" href="#inicio">
                 <img src="/img/Logo.png" width="200" alt="Logo DevSpace">
             </a>
 
-            <!-- Botón menú celular -->
+            <!--Menú hamburguesa-->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <!-- Enlaces -->
+            <!--Enlaces-->
             <div class="collapse navbar-collapse" id="menu">
-
-
-                <ul class=" navbar-nav nav-underline ms-4 ">
-
+                <ul class="navbar-nav nav-underline  ms-auto text-center gap-2">
                     <li class="nav-item">
-                        <a class="nav-link  " aria-current="page" href="#inicio">Inicio</a>
+                        <a class="nav-link" href="#inicio">Inicio</a>
                     </li>
-
                     <li class="nav-item">
                         <a class="nav-link" href="#cursos">Cursos</a>
                     </li>
-
-
                     <li class="nav-item">
                         <a class="nav-link" href="#docentes">Docentes</a>
                     </li>
-
                     <li class="nav-item">
                         <a class="nav-link" href="#contacto">Contacto</a>
                     </li>
-
                 </ul>
-
             </div>
 
         </div>
@@ -66,14 +65,14 @@
 
         <div class="container">
 
-            <div class="row align-items-cente g-4">
+            <div class="row align-items-center g-4">
 
                 <!-- Texto de portada -->
                 <div class="col-12 col-md-6 texto-portada ">
 
                     <span class="etiqueta " style="color:white">TU FUTURO COMIENZA ACÁ</span>
 
-                    <h1 style="color:blueviolet">
+                    <h1 style="color:blueviolet " class="fs-3 fs-md-1">
                         Transformá tu futuro con
                         <span>programación.</span>
                     </h1>
@@ -106,9 +105,9 @@
     </header>
 
     <!-- CURSOS -->
-    <section id="cursos" class="seccion">
+    <section id="cursos" class="cursos">
 
-        <div class="container  ">
+        <div class="container ">
 
             <div class="titulo-seccion d-flex flex-column align-items-center m-5 ">
                 <h3>NUESTROS CURSOS</h3>
@@ -182,54 +181,55 @@
 
 
 
+    <!--PORQUÉ ELEGIRNOS-->
 
     <section class="porque-elegirnos">
         <div class="container my-5 text-center">
 
-            <h4 class="mb-5">¿Por qué elegirnos?</h4>
+            <h3 class="mb-5">¿Por qué elegirnos?</h3>
 
             <ul class="list-unstyled row justify-content-center text-white g-4">
 
                 <!-- Clases online -->
                 <li class="col-12 col-md-5 col-lg-3">
-                    <div class="  rounded-4 p-4 h-100 d-flex flex-column align-items-center">
+                    <div class="  rounded-4 p-2 p-md-4  h-100 d-flex flex-column align-items-center">
 
-                        <i class="bi bi-display p-2 mb-3"></i>
+                        <i class="bi bi-display p-2 mb-2"></i>
                         <h5>Clases online</h5>
-                        <p>Aprendé desde cualquier lugar</p>
+                        <p class="small mb-0">Aprendé desde cualquier lugar</p>
 
                     </div>
                 </li>
 
                 <!-- Profesores expertos -->
                 <li class="col-12 col-md-5 col-lg-3">
-                    <div class="  rounded-4 p-4 h-100 d-flex flex-column align-items-center">
+                    <div class="  rounded-4 p-2 p-md-4 h-100 d-flex flex-column align-items-center">
 
-                        <i class="bi bi-people-fill p-2 mb-3"></i>
+                        <i class="bi bi-people-fill p-2 mb-2"></i>
                         <h5>Profesores expertos</h5>
-                        <p>Recibí acompañamiento</p>
+                        <p class="small mb-0">Recibí acompañamiento</p>
 
                     </div>
                 </li>
 
                 <!-- Proyectos prácticos -->
                 <li class="col-12 col-md-5 col-lg-3">
-                    <div class=" rounded-4 p-4 h-100 d-flex flex-column align-items-center">
+                    <div class=" rounded-4 p-2  p-md-4 h-100 d-flex flex-column align-items-center">
 
-                        <i class="bi bi-rocket p-2 mb-3"></i>
+                        <i class="bi bi-rocket p-2 mb-2"></i>
                         <h5>Proyectos prácticos</h5>
-                        <p>Aplicá lo aprendido</p>
+                        <p class="small mb-0">Aplicá lo aprendido</p>
 
                     </div>
                 </li>
 
                 <!-- Certificados -->
                 <li class="col-12 col-md-5 col-lg-3">
-                    <div class=" rounded-4 p-4 h-100 d-flex flex-column align-items-center">
+                    <div class=" rounded-4 p-2 p-md-4 h-100 d-flex flex-column align-items-center">
 
-                        <i class="bi bi-award-fill p-2 mb-3"></i>
+                        <i class="bi bi-award-fill p-2 mb-2"></i>
                         <h5>Certificados</h5>
-                        <p>Validá tus habilidades</p>
+                        <p class="small mb-0">Validá tus habilidades</p>
 
                     </div>
                 </li>
@@ -237,6 +237,8 @@
             </ul>
         </div>
     </section>
+
+    <!--DOCENTES-->
 
     <section class="docente" id="docentes">
 
@@ -251,33 +253,33 @@
                     <div class="card h-100">
                         <img src="/img/Martin Lopez.png" class="card-img-top w-100 object-fit-cover"
                             style="height: 250px;" alt="Martín López">
-                        <div class="card-body">
+                        <div class="card-body  p-2 p-md-3">
                             <h5 class="card-title">Martín López</h5>
-                            <p class="card-text">Desarrollo web</p>
+                            <p class="card-text small mb-0" ">Desarrollo web</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- DOCENTE 2 -->
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <div class="card h-100">
-                        <img src="/img/Camila Torres.png" class="card-img-top w-100 object-fit-cover"
-                            style="height: 250px;" alt="Camila Torres">
-                        <div class="card-body">
-                            <h5 class="card-title">Camila Torres</h5>
-                            <p class="card-text">JavaScript y React</p>
+                <div class=" col-12 col-sm-6 col-lg-3">
+                            <div class="card h-100">
+                                <img src="/img/Camila Torres.png" class="card-img-top w-100 object-fit-cover"
+                                    style="height: 250px;" alt="Camila Torres">
+                                <div class="card-body p-2 p-md-3 ">
+                                    <h5 class="card-title">Camila Torres</h5>
+                                    <p class="card-text small mb-0">JavaScript y React</p>
+                                </div>
+                            </div>
                         </div>
-                    </div>
-                </div>
 
-                <!-- DOCENTE 3 -->
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <div class="card h-100">
-                        <img src="/img/Nicolas Romero.png" class="card-img-top w-100 object-fit-cover"
-                            style="height: 250px;" alt="Nicolás Romero">
-                        <div class="card-body">
-                            <h5 class="card-title">Nicolás Romero</h5>
-                            <p class="card-text">Python</p>
+                        <!-- DOCENTE 3 -->
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <div class="card h-100">
+                                <img src="/img/Nicolas Romero.png" class="card-img-top w-100 object-fit-cover"
+                                    style="height: 250px;" alt="Nicolás Romero">
+                                <div class="card-body p-2 p-md-3 ">
+                                    <h5 class="card-title">Nicolás Romero</h5>
+                                    <p class="card-text small mb-0" ">Python</p>
                         </div>
                     </div>
                 </div>
@@ -287,149 +289,151 @@
     </section>
 
 
-    <section class="py-5">
+    <!--FORMULARIO DE INSCRIPCIÓN-->
 
-    <div class="container">
+    <section class=" py-5">
 
-        <div class="row align-items-center g-5 ">
+                                    <div class="container">
 
-            
-            <div class="col-12 col-lg-6   ">
+                                        <div class="row align-items-center g-5 ">
 
-                <section class="inscripcion" id="inscripcion">
 
-                    <h4 class="mb-4  mt-5">¡Sumate a DevSpace!</h4>
+                                            <div class="col-12 col-lg-6   ">
 
-                    <p class="text-white">
-                        Completá el formulario y comenzá tu camino en la programación.
+                                                <section class="inscripcion" id="inscripcion">
+
+                                                    <h4 class="mb-4  mt-5">¡Sumate a DevSpace!</h4>
+
+                                                    <p class="text-white">
+                                                        Completá el formulario y comenzá tu camino en la programación.
+                                                    </p>
+
+                                                    <form>
+
+                                                        <div class="mb-3">
+                                                            <label for="nombre-apellido" class="form-label text-white">
+                                                                Nombre y apellido
+                                                            </label>
+                                                            <input type="text" class="form-control "
+                                                                id="nombre-apellido" placeholder="Nombre y apellido">
+                                                        </div>
+
+                                                        <div class="mb-3">
+                                                            <label for="correo" class="form-label text-white">
+                                                                Correo electrónico
+                                                            </label>
+                                                            <input type="email" class="form-control " id="correo"
+                                                                placeholder="Correo electrónico">
+
+                                                            <div class="form-text text-white">
+                                                                Nunca compartiremos tu correo electrónico con nadie más.
+                                                            </div>
+                                                        </div>
+
+                                                        <div class="mb-3">
+                                                            <label for="curso" class="form-label text-white">
+                                                                Curso de interés
+                                                            </label>
+
+                                                            <select class="form-select " id="curso">
+                                                                <option selected disabled>Seleccioná un curso</option>
+                                                                <option value="1">HTML</option>
+                                                                <option value="2">JavaScript</option>
+                                                                <option value="3">React</option>
+                                                                <option value="4">Python</option>
+                                                            </select>
+                                                        </div>
+
+                                                        <div class="mb-3">
+                                                            <label for="mensaje" class="form-label text-white">
+                                                                Mensaje o consulta
+                                                            </label>
+                                                            <textarea class="form-control " id="mensaje" rows="3"
+                                                                placeholder="Escribí tu consulta..."></textarea>
+                                                        </div>
+
+                                                        <button type="submit" class="btn btn-principal ">
+                                                            Enviar inscripción
+                                                        </button>
+
+                                                    </form>
+
+                                                </section>
+
+                                            </div>
+
+                                            <!-- CONTACTO  -->
+                                            <div class="col-12 col-lg-6  ">
+
+                                                <section class="contacto" id="contacto">
+
+                                                    <h4 class="text-center mb-4">
+                                                        ¡Contactate con DevSpace!
+                                                    </h4>
+
+                                                    <ul class="list-unstyled text-white mx-auto"
+                                                        style="max-width: 350px;">
+
+                                                        <li class="d-flex align-items-center mb-4">
+                                                            <i class="bi bi-envelope me-3"></i>
+                                                            contacto@devspace.com.ar
+                                                        </li>
+
+                                                        <li class="d-flex align-items-center mb-4">
+                                                            <i class="bi bi-telephone me-3"></i>
+                                                            +54 9 11 5555-1234
+                                                        </li>
+
+                                                        <li class="d-flex align-items-center mb-4">
+                                                            <i class="bi bi-geo-alt me-3"></i>
+                                                            Buenos Aires, Argentina
+                                                        </li>
+
+                                                        <li class="d-flex align-items-center mb-4">
+                                                            <i class="bi bi-instagram me-3"></i>
+                                                            @devspace.academia
+                                                        </li>
+
+                                                        <li class="d-flex align-items-center mb-4">
+                                                            <i class="bi bi-clock me-3"></i>
+                                                            Lunes a viernes de 9 a 18 hs
+                                                        </li>
+
+                                                    </ul>
+
+                                                </section>
+
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+    </section>
+
+    <!--PIE DE PÁGINA-->
+    <footer class="py-4">
+
+        <div class="container">
+
+            <div class="row align-items-center justify-content-center text-center g-3">
+
+                <!-- LOGO -->
+                <div class="col-12 col-md-auto">
+                    <img src="/img/Logo.png" class="img-fluid" style="max-width: 200px;" alt="Logo DevSpace">
+                </div>
+
+                <!-- DERECHOS RESERVADOS -->
+                <div class="col-12 col-md-auto">
+                    <p class="text-white mb-0">
+                        © 2026 DevSpace. Todos los derechos reservados.
                     </p>
-
-                    <form>
-
-                        <div class="mb-3">
-                            <label for="nombre-apellido" class="form-label text-white">
-                                Nombre y apellido
-                            </label>
-                            <input type="text" class="form-control w-50" id="nombre-apellido"
-                                placeholder="Nombre y apellido">
-                        </div>
-
-                        <div class="mb-3">
-                            <label for="correo" class="form-label text-white">
-                                Correo electrónico
-                            </label>
-                            <input type="email" class="form-control w-50" id="correo"
-                                placeholder="Correo electrónico">
-
-                            <div class="form-text text-white">
-                                Nunca compartiremos tu correo electrónico con nadie más.
-                            </div>
-                        </div>
-
-                        <div class="mb-3">
-                            <label for="curso" class="form-label text-white">
-                                Curso de interés
-                            </label>
-
-                            <select class="form-select w-50" id="curso">
-                                <option selected disabled>Seleccioná un curso</option>
-                                <option value="1">HTML</option>
-                                <option value="2">JavaScript</option>
-                                <option value="3">React</option>
-                                <option value="4">Python</option>
-                            </select>
-                        </div>
-
-                        <div class="mb-3">
-                            <label for="mensaje" class="form-label text-white">
-                                Mensaje o consulta
-                            </label>
-                            <textarea class="form-control w-50" id="mensaje" rows="3"
-                                placeholder="Escribí tu consulta..."></textarea>
-                        </div>
-
-                        <button type="submit" class="btn btn-principal ">
-                            Enviar inscripción
-                        </button>
-
-                    </form>
-
-                </section>
-
-            </div>
-
-            <!-- CONTACTO  -->
-            <div class="col-12 col-lg-6  ">
-
-                <section class="contacto" id="contacto">
-
-                    <h4 class="text-center mb-4">
-                        ¡Contactate con DevSpace!
-                    </h4>
-
-                    <ul class="list-unstyled text-white mx-auto" style="max-width: 350px;">
-
-                        <li class="d-flex align-items-center mb-4">
-                            <i class="bi bi-envelope me-3"></i>
-                            contacto@devspace.com.ar
-                        </li>
-
-                        <li class="d-flex align-items-center mb-4">
-                            <i class="bi bi-telephone me-3"></i>
-                            +54 9 11 5555-1234
-                        </li>
-
-                        <li class="d-flex align-items-center mb-4">
-                            <i class="bi bi-geo-alt me-3"></i>
-                            Buenos Aires, Argentina
-                        </li>
-
-                        <li class="d-flex align-items-center mb-4">
-                            <i class="bi bi-instagram me-3"></i>
-                            @devspace.academia
-                        </li>
-
-                        <li class="d-flex align-items-center mb-4">
-                            <i class="bi bi-clock me-3"></i>
-                            Lunes a viernes de 9 a 18 hs
-                        </li>
-
-                    </ul>
-
-                </section>
+                </div>
 
             </div>
 
         </div>
-    </div>
 
-</section>
-
-<!--PIE DE PÁGINA-->
-<footer class="py-4">
-
-    <div class="container">
-
-        <div class="row align-items-center justify-content-center text-center g-3">
-
-            <!-- LOGO -->
-            <div class="col-12 col-md-auto">
-                <img src="/img/Logo.png" class="img-fluid" style="max-width: 200px;"
-                    alt="Logo DevSpace">
-            </div>
-
-            <!-- DERECHOS RESERVADOS -->
-            <div class="col-12 col-md-auto">
-                <p class="text-white mb-0">
-                    © 2026 DevSpace. Todos los derechos reservados.
-                </p>
-            </div>
-
-        </div>
-
-    </div>
-
-</footer>
+    </footer>
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
