@@ -39,7 +39,6 @@ label {
 
 /* Título de portada */
 .texto-portada h1 {
-    font-size: 40px;
     line-height: 1.4;
 }
 
@@ -96,7 +95,7 @@ label {
 .porque-elegirnos h3 {
     color: blueviolet;
     font-family: 'Orbitron', sans-serif;
-    font-size: 25px;
+    
 }
 /*Tarjetas*/
 .card,
@@ -118,27 +117,16 @@ label {
     font-size: 12px;
     border-radius: 20px;
 }
-/*Parrafos*/
-.cursos p,
-.docente p {
-    font-size: 14px;
-}
+/*Duracion del curso*/
 
 .card b {
     font-size: 12px;
     font-weight: 500;
 }
-
-
-.porque-elegirnos h5,
-.cursos h5 {
-    font-size: 18px;
+.cursos p{
+    font-size: 15px;
 }
-
-.porque-elegirnos p {
-    font-size: 13px;
-}
-
+/*Iconos*/
 .porque-elegirnos i {
     background-color: #a855f7;
     border-radius: 25px;
@@ -149,14 +137,6 @@ label {
 .porque-elegirnos i:hover {
     background-color: rgb(183, 130, 236);
 }
-
-/* DOCENTES */
-
-.docente .card-title {
-    font-size: 18px;
-    /* Nombre del docente */
-}
-
 
 
 .contacto i {
@@ -184,9 +164,5 @@ label {
 /*Pie de página*/
 footer {
     background-color: #1e1b2e;
-}
-
-footer p {
-    font-size: 15px;
 }
 
